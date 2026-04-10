@@ -12,7 +12,7 @@ const handler = async (req, res) => {
 
     const data = await resend.emails.send({
       from: 'Acme <onboarding@resend.dev>',
-      to: 'andreamichelleolivasrivera@gmail.com',
+      to: 'karen.cassani.p@gmail.com',
       subject: 'hello world',
       html: `<strong>it works!</strong>
       <strong>${message}</strong>`,
